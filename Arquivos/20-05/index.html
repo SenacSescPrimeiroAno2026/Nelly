@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Guia de Turismo da Cidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <h1>Guia de Turismo da Cidade</h1>
+        <p>Conheça os melhores lugares turísticos de Santa Cruz do Sul.</p>
+    </header>
+
+    <!-- Menu -->
+    <nav class="menu">
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#pontos">Pontos turísticos</a></li>
+            <li><a href="#roteiro">Roteiro</a></li>
+            <li><a href="#sugestao">Sugestão</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sobre -->
+    <section id="sobre" class="secao">
+        <h2>Sobre o Guia</h2>
+
+        <p>
+            Este site foi criado para apresentar os principais pontos turísticos
+            da cidade e ajudar visitantes a planejarem seus passeios.
+        </p>
+
+        <ul>
+            <li>Apresentar locais interessantes da cidade.</li>
+            <li>Ajudar visitantes a organizar passeios.</li>
+            <li>Valorizar espaços culturais e naturais.</li>
+            <li>Facilitar o acesso a informações turísticas.</li>
+        </ul>
+    </section>
+
+    <!-- Pontos Turísticos -->
+    <section id="pontos" class="secao">
+        <h2>Pontos Turísticos</h2>
+
+        <div class="card">
+            <h3>Catedral São João Batista</h3>
+            <p>Igreja histórica localizada no centro da cidade.</p>
+            <p><strong>Tipo:</strong> Histórico</p>
+        </div>
+
+        <div class="card">
+            <h3>Parque da Oktoberfest</h3>
+            <p>Local utilizado para eventos culturais e lazer.</p>
+            <p><strong>Tipo:</strong> Cultural</p>
+        </div>
+
+        <div class="card">
+            <h3>Lago Dourado</h3>
+            <p>Espaço natural ideal para caminhadas e descanso.</p>
+            <p><strong>Tipo:</strong> Natural</p>
+        </div>
+    </section>
+
+    <!-- Tabela -->
+    <section id="roteiro" class="secao">
+        <h2>Roteiro Sugerido</h2>
+
+        <table>
+            <tr>
+                <th>Horário</th>
+                <th>Local</th>
+                <th>Atividade</th>
+                <th>Tempo estimado</th>
+            </tr>
+
+            <tr>
+                <td>08h</td>
+                <td>Praça Central</td>
+                <td>Caminhada e fotos</td>
+                <td>1 hora</td>
+            </tr>
+
+            <tr>
+                <td>09h</td>
+                <td>Museu Municipal</td>
+                <td>Visitação</td>
+                <td>1 hora</td>
+            </tr>
+
+            <tr>
+                <td>10h30</td>
+                <td>Parque da Cidade</td>
+                <td>Trilha leve</td>
+                <td>1h30</td>
+            </tr>
+
+            <tr>
+                <td>12h</td>
+                <td>Restaurante Local</td>
+                <td>Almoço</td>
+                <td>1 hora</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Formulário -->
+    <section id="sugestao" class="secao">
+        <h2>Sugira um Novo Local</h2>
+
+        <form>
+
+            <label>Nome completo:</label>
+            <input type="text" placeholder="Digite seu nome">
+
+            <label>E-mail:</label>
+            <input type="email" placeholder="Digite seu e-mail">
+
+            <label>Nome do local sugerido:</label>
+            <input type="text" placeholder="Nome do local">
+
+            <label>Tipo de local:</label>
+            <select>
+                <option>Cultural</option>
+                <option>Natural</option>
+                <option>Histórico</option>
+                <option>Gastronômico</option>
+                <option>Outro</option>
+            </select>
+
+            <label>Descrição do local:</label>
+            <textarea rows="5"></textarea>
+
+            <button type="submit">Enviar sugestão</button>
+
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p>Obrigado por visitar nosso guia turístico!</p>
+    </footer>
+
+</body>
+
+</html>
