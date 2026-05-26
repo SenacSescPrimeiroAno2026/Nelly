@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <h1>Feira de Ciências</h1>
+
+        <p>
+            O evento escolar de nossa escola do ano de 2026 será uma
+            feira de ciências, em que cada série apresentará seus projetos.
+        </p>
+       <a href="#inscricao" class="btn-inscricao">
+    <button>Inscreva-se</button>
+</a>
+
+        <nav>
+            <a href="#sobre"><button>Sobre</button></a>
+            <a href="#programacao"><button>Programação</button></a>
+            <a href="#inscricao"><button>Inscrição</button></a>
+            <a href="#contato"><button>Contato</button></a>
+        </nav>
+    </header>
+
+    <!-- Seção Sobre -->
+    <section id="sobre">
+        <h2>Sobre o Evento</h2>
+
+        <p>
+            Neste evento de feira de ciências teremos projetos usando
+            tecnologia, que cada série irá desenvolver.
+        </p>
+
+        <h3>Objetivos do Evento</h3>
+
+        <ul>
+            <li>Apresentar projetos dos alunos</li>
+            <li>Desenvolver habilidades tecnológicas</li>
+            <li>Incentivar o ensino da tecnologia</li>
+            <li>Promover integração em turma</li>
+        </ul>
+    </section>
+
+    <!-- Programação -->
+    <section id="programacao">
+        <h2>Programação</h2>
+
+        <table border="1">
+            <tr>
+                <th>Horário</th>
+                <th>Atividade</th>
+                <th>Local</th>
+                <th>Responsável</th>
+            </tr>
+
+            <tr>
+                <td>08h</td>
+                <td>Abertura do evento</td>
+                <td>Auditório</td>
+                <td>Coordenação</td>
+            </tr>
+
+            <tr>
+                <td>09h</td>
+                <td>Oficina de HTML e CSS</td>
+                <td>Laboratório</td>
+                <td>Professor</td>
+            </tr>
+
+            <tr>
+                <td>10h</td>
+                <td>Apresentação de projetos</td>
+                <td>Sala 2</td>
+                <td>Alunos</td>
+            </tr>
+
+            <tr>
+                <td>11h</td>
+                <td>Encerramento</td>
+                <td>Auditório</td>
+                <td>Direção</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Formulário -->
+    <section id="inscricao">
+        <h2>Inscrição</h2>
+
+        <form>
+
+            <label for="name">Nome:</label><br>
+            <input type="text" id="name" name="nome"><br><br>
+
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="opcao">Participação:</label><br>
+            <select id="opcao" name="participacao">
+                <option value="aluno">Aluno</option>
+                <option value="professor">Professor</option>
+            </select>
+
+            <br><br>
+
+            <label for="mensagem">Observações:</label><br>
+            <textarea id="mensagem" name="observacoes"></textarea>
+
+            <br><br>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="rodape" id="contato">
+        <p>Desenvolvido pela turma da primeira série Sesc 2026</p>
+    </footer>
+
+</body>
+</html>
