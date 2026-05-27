@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Repositório ^_^</title>
     <style>
+        .links-section{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
         :root {
             --bg-color: #fff5f6;
             --text-color: #6d4c53;
@@ -16,6 +21,8 @@
 
         body {
             background-color: var(--bg-color);
+            justify-content: center;
+            align-items:center
             color: var(--text-color);
             font-family: var(--font-main);
             margin: 0;
@@ -23,12 +30,15 @@
             line-height: 1.6;
         }
 
-        .container {
-            max-width: 700px;
-            margin: 40px auto;
-            padding: 20px;
-        }
+        .container{
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
         header {
             text-align: center;
             margin-bottom: 40px;
@@ -54,30 +64,46 @@
             font-style: italic;
         }
 
-        .card {
-            background-color: white;
-            border: 3px solid var(--primary-pink);
-            border-radius: 20px;
-            padding: 25px;
-            margin-bottom: 25px;
-            box-shadow: 0 8px 0px var(--primary-pink);
-            transition: transform 0.2s;
-        }
+    .card{
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 
-        .card:hover {
-            transform: translateY(-3px);
-        }
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
 
-        .card h2 {
-            color: #ff85a1;
-            margin-top: 0;
-            font-size: 1.4rem;
-            border-bottom: 2px dashed var(--primary-pink);
-            padding-bottom: 8px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
+.card h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card a{
+    text-decoration: none;
+    background: linear-gradient(135deg, #ff7eb3, #ff4f81);
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 12px rgba(255, 79, 129, 0.3);
+}
+
+.card a:hover{
+    transform: translateY(-4px) scale(1.03);
+    background: linear-gradient(135deg, #ff4f81, #ff7eb3);
+    box-shadow: 0 8px 18px rgba(255, 79, 129, 0.5);
+}
+
+.card a:active{
+    transform: scale(0.98);
 
         ul {
             list-style-type: '🌸 ';
@@ -97,24 +123,27 @@
             margin-top: 30px;
         }
 
-        .btn {
-            background-color: var(--primary-pink);
-            color: #7c444f;
-            padding: 12px 30px;
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: bold;
-            border: 2px solid var(--dark-pink);
-            box-shadow: 0 4px 0px var(--dark-pink);
-            display: inline-block;
-            transition: all 0.2s;
-        }
+.btn{
+    background: linear-gradient(135deg, #ff7eb3, #ff4f81);
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    display: inline-block;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 12px rgba(255, 79, 129, 0.3);
+}
 
-        .btn:hover {
-            background-color: var(--dark-pink);
-            transform: scale(1.05);
-            box-shadow: 0 2px 0px var(--dark-pink);
-        }
+.btn:hover{
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 8px 18px rgba(255, 79, 129, 0.5);
+}
+
+.btn:active{
+    transform: scale(0.98);
+}
 
         footer {
             text-align: center;
@@ -150,6 +179,7 @@
 
     <div class="card">
         <h2><span>🍰</span> Meus projetos</h2>
+        <br><br>
         <a href="Arquivos/aula/index.html">Avaliação</a>
         <a href="Arquivos/14-04/index.html">Colunas</a>
         <a href="Arquivos/aola/index.html">Filmes</a>
