@@ -1,0 +1,97 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* FUNDO */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* CALENDÁRIO */
+.calendar {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* CABEÇALHO */
+.header {
+  padding: 25px;
+  text-align: center;
+  background: rgba(255,255,255,0.08);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* DIAS DA SEMANA */
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+}
+
+.weekdays div {
+  padding: 15px;
+  font-weight: bold;
+  color: #dfe9ff;
+  background: rgba(255,255,255,0.05);
+}
+
+/* DIAS */
+.days div {
+  padding: 18px;
+  margin: 4px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+/* HOVER */
+.days div:hover {
+  background: rgba(255,255,255,0.2);
+  transform: scale(1.08);
+}
+
+/* DIA ATUAL */
+.today {
+  background: #00c6ff;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0,114,255,0.5);
+}
+
+/* DIAS VAZIOS */
+.empty {
+  visibility: hidden;
+}
+
+/* RESPONSIVO */
+@media (max-width: 450px) {
+  .calendar {
+    width: 95%;
+  }
+
+  .days div {
+    padding: 14px;
+  }
+}
