@@ -1,212 +1,103 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Repositório ^_^</title>
-    <style>
-        .links-section{
-    display: flex;
-    justify-content: center;
-    margin-top: 30px;
-}
-        :root {
-            --bg-color: #fff5f6;
-            --text-color: #6d4c53;
-            --primary-pink: #ffccd5;
-            --dark-pink: #ffb3c1;
-            --soft-white: #fff0f3;
-            --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            justify-content: center;
-            align-items:center
-            color: var(--text-color);
-            font-family: var(--font-main);
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
-
-        .container{
-    max-width: 700px;
-    margin: 40px auto;
-    padding: 20px;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .avatar-area {
-            font-size: 4rem;
-            animation: bounce 2s infinite;
-            display: inline-block;
-            margin-bottom: 10px;
-        }
-
-        h1 {
-            color: #ff758f;
-            font-size: 2.2rem;
-            margin: 10px 0;
-            text-shadow: 2px 2px #fff;
-        }
-
-        .subtitle {
-            font-size: 1.1rem;
-            color: #a3707a;
-            font-style: italic;
-        }
-
-    .card{
-    background: #ffffff;
-    padding: 25px;
-    border-radius: 20px;
-    width: 320px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    justify-content: center;
-}
-
-.card h2{
-    font-family: Arial, Helvetica, sans-serif;
-    color: #333;
-    margin-bottom: 10px;
-}
-
-.card a{
-    text-decoration: none;
-    background: linear-gradient(135deg, #ff7eb3, #ff4f81);
-    color: white;
-    padding: 14px;
-    border-radius: 12px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: bold;
-    text-align: center;
-    transition: all 0.3s ease;
-    box-shadow: 0 5px 12px rgba(255, 79, 129, 0.3);
-}
-
-.card a:hover{
-    transform: translateY(-4px) scale(1.03);
-    background: linear-gradient(135deg, #ff4f81, #ff7eb3);
-    box-shadow: 0 8px 18px rgba(255, 79, 129, 0.5);
-}
-
-.card a:active{
-    transform: scale(0.98);
-
-        ul {
-            list-style-type: '🌸 ';
-            padding-left: 20px;
-        }
-
-        li {
-            margin-bottom: 10px;
-        }
-
-        li strong {
-            color: #ff758f;
-        }
-
-        .links-section {
-            text-align: center;
-            margin-top: 30px;
-        }
-
-.btn{
-    background: linear-gradient(135deg, #ff7eb3, #ff4f81);
-    color: white;
-    padding: 14px 30px;
-    text-decoration: none;
-    border-radius: 12px;
-    font-weight: bold;
-    font-family: Arial, Helvetica, sans-serif;
-    display: inline-block;
-    transition: all 0.3s ease;
-    box-shadow: 0 5px 12px rgba(255, 79, 129, 0.3);
-}
-
-.btn:hover{
-    transform: translateY(-4px) scale(1.03);
-    box-shadow: 0 8px 18px rgba(255, 79, 129, 0.5);
-}
-
-.btn:active{
-    transform: scale(0.98);
-}
-
-        footer {
-            text-align: center;
-            font-size: 0.9rem;
-            margin-top: 50px;
-            color: #c9939d;
-        }
-
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-    </style>
+    <title>Meu Portfólio | Atividades</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="container">
     <header>
-        <div class="avatar-area">(｡♥‿♥｡)</div>
-        <h1>Bem-vindo ao meu repositório! ✨</h1>
-        <p class="subtitle">Aqui você verá meus códigos e projetos.</p>
+        <h2>✳ meuportfólio</h2>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="https://github.com/coelhinhosfofos/atividades"
+               target="_blank">GitHub ↗</a>
+        </nav>
     </header>
 
-    <div class="card">
-        <h2><span>🎀</span> Sobre Este Espaço</h2>
-        <p>Este é o meu repositório do Github. Aqui eu coloco meus projetos de programação e tudo o que estou aprendendo no momento!</p>
-    </div>
+    <section class="inicio" id="inicio">
+        <div>
+            <p class="subtitulo">PORTFÓLIO DE DESENVOLVIMENTO</p>
 
-     <div class="card">
-        <h2><span>🪽</span> Sobre mim</h2>
-        <p>Meu nome é Vicente/Nelly, tenho 15 anos, nasci em 10 de novembro e eu gosto muito de coisas fofas, animais, como coelhos e ratinhos, e a cor rosa! Sou fluente em inglês e eu adoraria me mudar para a Australia. Diferente dos meu gosto por coisas fofas, gosto muito de jogos de terror, e adoraria desenvolver uma visual novel desse gênero! </p>
-    </div>
+            <h1>Ideias que viram<br><span>projetos.</span></h1>
 
-    <div class="card">
-        <h2><span>🍰</span> Meus projetos</h2>
-        <br><br>
-        <a href="Arquivos/aula/index.html">Avaliação</a>
-        <a href="Arquivos/14-04/index.html">Colunas</a>
-        <a href="Arquivos/aola/index.html">Filmes</a>
-        <a href="Arquivos/aola2/index.html">Jogos educativos</a>
-        <a href="Arquivos/20-05/index.html">Guia de turismo</a>
-        <a href="Arquivos/calendario/">Calendário</a>
-        <a href="Arquivos/aulaaa/index.html">Teste</a>
-        <a href="Arquivos/tiktok/index.html">Perfil do Tiktok</a>
-        <a href="Arquivos/cores2/index.html">Cores e Botões</a>
-        <a href="https://www.figma.com/site/pxMLS8095yPaGHFlYgrrFS/Nelly?t=exGSmSc5pHJNagd8-1">Avaliação Wireframes</a>
-        <a href="https://studio.code.org/certificate_images/eyJuYW1lIjoiTkVMTFkgTUFSSUEgRE8gQU1BUkFMIFNDSE5FSURFUiIsImNvdXJzZSI6ImFxdWF0aWMifQ==.jpg">Studio code Minecraft</a>
-        <a href="https://studio.code.org/certificate_images/eyJuYW1lIjoiTkVMTFkgTUFSSUEgRE8gQU1BUkFMIFNDSE5FSURFUiIsImNvdXJzZSI6Imhlcm8ifQ==.jpg">Studio code Minecraft 2</a>
-        <a href="https://studio.code.org/certificate_images/eyJuYW1lIjoiTkVMTFkgTUFSSUEgRE8gQU1BUkFMIFNDSE5FSURFUiIsImNvdXJzZSI6Im1jIn0=.jpg">Studio code Minecraft 3</a>
-        <a href="https://studio.code.org/certificate_images/eyJuYW1lIjoiTkVMTFkgTUFSSUEgRE8gQU1BUkFMIFNDSE5FSURFUiIsImNvdXJzZSI6Im1pbmVjcmFmdCJ9.jpg">Studio code Minecraft 4</a>
-        <a href="https://canva.link/0eal9sbwtyu4mgu">Mapa Mental Minecraft hora do código</a>
+            <p class="descricao">
+                Um espaço para reunir atividades, experiências e
+                projetos desenvolvidos durante meus estudos de programação.
+            </p>
 
-    </div>
+            <a href="#projetos" class="botao">Explorar projetos ↓</a>
+        </div>
 
-    <div class="links-section">
-        <a href="https://github.com/coelhinhosfofos" target="_blank" class="btn">Visite meu perfil! 🏠</a>
-    </div>
+        <div class="imagem">
+            <div class="cartao">
+                <h2>✳</h2>
+                <p>CRIATIVIDADE</p>
+                <small>Aprendendo e criando um projeto de cada vez.</small>
+            </div>
+        </div>
+    </section>
+<div class="projeto destaque">
+    <span>PROJETO EM DESTAQUE</span>
+
+    <h3>Projeto Integrador</h3>
+
+    <p>
+        Desenvolvimento de um site sobre tatuagens,
+        piercings e profissionais da área.
+    </p>
+
+    <a href="https://github.com/coelhinhosfofos/projetointegrador"
+       target="_blank">
+        Acessar projeto ↗
+    </a>
+</div>
+    <section class="projetos" id="projetos">
+        <h2>Meus projetos<span>.</span></h2>
+
+        <p>Confira algumas das atividades desenvolvidas.</p>
+
+        <div class="filtros">
+            <input type="text" id="pesquisa"
+                   placeholder="Buscar projeto...">
+
+            <select id="categoria">
+                <option value="todos">Todas as categorias</option>
+            </select>
+        </div>
+
+        <p id="mensagem"></p>
+
+        <div id="listaProjetos" class="lista-projetos"></div>
+    </section>
+
+    <section class="sobre" id="sobre">
+        <h2>Sobre mim</h2>
+
+        <p>
+            Este portfólio reúne meus exercícios e projetos de programação.
+            A ideia é acompanhar minha evolução, organizar o que desenvolvi
+            e facilitar o acesso a cada atividade.
+        </p>
+
+        <a href="https://github.com/coelhinhosfofos/atividades"
+           target="_blank">
+            Acessar repositório ↗
+        </a>
+        
+    </section>
 
     <footer>
-        Sesc Santa Cruz do Sul
+        <p>Feito com dedicação ✳</p>
+        <p>Meu portfólio - 2026</p>
     </footer>
-</div>
 
+    <script src="script.js"></script>
 </body>
 </html>
-
