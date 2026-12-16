@@ -1,6 +1,4 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Special+Elite&display=swap');
-
 * {
     margin: 0;
     padding: 0;
@@ -12,25 +10,23 @@ html {
 }
 
 body {
-    font-family: 'Quicksand', sans-serif;
-    background-color: #160f19;
-    color: #ffe6f5;
+    font-family: Arial, sans-serif;
+    background-color: #151117;
+    color: #f8eaf3;
 }
-
-/* CABEÇALHO */
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 25px 8%;
-    background-color: #211323;
-    border-bottom: 1px solid #71345f;
+    background-color: #201923;
+    border-bottom: 1px solid #493044;
 }
 
 header h2 {
-    color: #ff69b4;
-    font-size: 23px;
+    font-size: 22px;
+    color: #ff80bd;
 }
 
 nav {
@@ -40,17 +36,14 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: #f5c5e5;
+    color: #d8c3d2;
     font-size: 14px;
     font-weight: bold;
-    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #ff69b4;
+    color: #ff80bd;
 }
-
-/* INÍCIO */
 
 .inicio {
     min-height: 480px;
@@ -59,51 +52,45 @@ nav a:hover {
     justify-content: space-between;
     padding: 70px 10%;
     gap: 40px;
-    background: linear-gradient(135deg, #160f19, #30152c);
 }
 
 .subtitulo {
-    color: #ff69b4;
+    color: #ff80bd;
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 2px;
 }
 
 .inicio h1 {
-    font-family: 'Special Elite', cursive;
     font-size: 65px;
     margin: 20px 0;
     line-height: 1.1;
 }
 
 .inicio h1 span {
-    color: #ff69b4;
+    color: #ff80bd;
 }
 
 .descricao {
     max-width: 430px;
-    color: #d5b4ca;
+    color: #c4b2c0;
     line-height: 1.8;
     margin-bottom: 30px;
 }
 
 .botao {
     display: inline-block;
-    background-color: #ff69b4;
-    color: #1c1020;
+    background-color: #ff69ad;
+    color: #1b111a;
     padding: 15px 22px;
     border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
-    transition: 0.3s;
 }
 
 .botao:hover {
-    background-color: #ffc1e3;
-    transform: scale(1.05);
+    background-color: #d94d91;
 }
-
-/* CARTÃO DECORATIVO */
 
 .imagem {
     display: flex;
@@ -111,28 +98,27 @@ nav a:hover {
     align-items: center;
     width: 300px;
     height: 300px;
-    background-color: #542346;
+    background-color: #392438;
     border-radius: 50%;
-    box-shadow: 0 0 40px #ff69b455;
 }
 
 .cartao {
     width: 190px;
     height: 230px;
-    background-color: #0d0911;
+    background-color: #0d0b10;
     color: white;
     padding: 25px;
-    border: 2px solid #ff69b4;
     border-radius: 8px;
+    border: 1px solid #ff69ad;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     transform: rotate(7deg);
-    box-shadow: 0 0 20px #ff69b455;
+    box-shadow: 0 0 20px #ff69ad33;
 }
 
 .cartao h2 {
-    color: #ff69b4;
+    color: #ff80bd;
     font-size: 75px;
     text-align: center;
 }
@@ -140,34 +126,29 @@ nav a:hover {
 .cartao p {
     font-size: 12px;
     letter-spacing: 2px;
-    color: #ff9bd0;
 }
 
 .cartao small {
     line-height: 1.5;
-    color: #d5b4ca;
+    color: #d0c1ce;
 }
-
-/* PROJETOS */
 
 .projetos {
     padding: 70px 10%;
-    border-top: 1px solid #71345f;
-    background-color: #1c1220;
+    border-top: 1px solid #493044;
 }
 
 .projetos h2 {
     font-size: 40px;
     margin-bottom: 10px;
-    color: #ffe6f5;
 }
 
 .projetos h2 span {
-    color: #ff69b4;
+    color: #ff80bd;
 }
 
 .projetos > p {
-    color: #c9a6bd;
+    color: #c4b2c0;
 }
 
 .filtros {
@@ -179,19 +160,15 @@ nav a:hover {
 .filtros input,
 .filtros select {
     padding: 14px;
-    border: 1px solid #71345f;
+    border: 1px solid #493044;
     border-radius: 5px;
-    background-color: #2a192e;
-    color: #ffe6f5;
+    background-color: #241c28;
+    color: #f8eaf3;
     font-size: 14px;
 }
 
 .filtros input {
     flex: 1;
-}
-
-.filtros input::placeholder {
-    color: #bd91ae;
 }
 
 .lista-projetos {
@@ -201,101 +178,106 @@ nav a:hover {
 }
 
 .projeto {
-    background-color: #2a192e;
+    background-color: #241c28;
     padding: 25px;
-    border: 1px solid #71345f;
+    border: 1px solid #493044;
     border-radius: 7px;
     transition: 0.3s;
 }
 
 .projeto:hover {
     transform: translateY(-5px);
-    border-color: #ff69b4;
-    box-shadow: 0 0 20px #ff69b433;
+    border-color: #ff80bd;
+    box-shadow: 0 10px 25px #ff69ad22;
 }
 
 .projeto h3 {
     margin: 20px 0 10px;
     font-size: 19px;
-    color: #ff9bd0;
+    color: #ffb2d7;
 }
 
 .projeto p {
-    color: #d5b4ca;
+    color: #c4b2c0;
     font-size: 13px;
     margin-bottom: 20px;
 }
 
 .projeto a {
-    color: #ff69b4;
+    color: #ff80bd;
     text-decoration: none;
     font-size: 13px;
     font-weight: bold;
 }
 
 .projeto a:hover {
-    color: #ffc1e3;
     text-decoration: underline;
 }
 
-/* PROJETO EM DESTAQUE */
-
-.destaque {
-    border: 2px solid #ff69b4;
-    background: linear-gradient(135deg, #3a1d36, #251426);
-    box-shadow: 0 0 15px #ff69b433;
-}
-
-.destaque span {
-    color: #ff69b4;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
-/* SOBRE */
-
 .sobre {
     padding: 60px 10%;
-    border-top: 1px solid #71345f;
-    background-color: #160f19;
+    border-top: 1px solid #493044;
 }
 
 .sobre h2 {
     font-size: 32px;
     margin-bottom: 20px;
-    color: #ff69b4;
+    color: #ffb2d7;
 }
 
 .sobre p {
     max-width: 600px;
     line-height: 1.8;
-    color: #d5b4ca;
+    color: #c4b2c0;
     margin-bottom: 20px;
 }
 
 .sobre a {
-    color: #ff69b4;
+    color: #ff80bd;
     text-decoration: none;
     font-weight: bold;
 }
-
-/* RODAPÉ */
 
 footer {
     display: flex;
     justify-content: space-between;
     padding: 25px 8%;
-    border-top: 1px solid #71345f;
-    background-color: #211323;
-    color: #d5b4ca;
+    border-top: 1px solid #493044;
+    color: #bba8b8;
     font-size: 12px;
 }
 
 #mensagem {
     margin: 15px 0;
     font-size: 13px;
-    color: #ff9bd0;
+}
+
+/* FOTOS DAS BANDAS */
+
+.imagem-banda {
+    width: 190px;
+    height: 130px;
+    object-fit: cover;
+    border: 2px solid #ff80bd;
+    border-radius: 5px;
+    box-shadow: 0 0 12px #ff69ad44;
+    filter: grayscale(35%) contrast(115%);
+    transition: 0.3s;
+    margin: 15px;
+}
+
+.imagem-banda:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05) rotate(-2deg);
+    box-shadow: 0 0 20px #ff69ad;
+}
+
+.isf {
+    display: inline-block;
+}
+
+.ahe {
+    display: block;
 }
 
 /* RESPONSIVIDADE */
@@ -337,5 +319,10 @@ footer {
     footer {
         flex-direction: column;
         gap: 10px;
+    }
+
+    .imagem-banda {
+        max-width: 100%;
+        height: auto;
     }
 }
